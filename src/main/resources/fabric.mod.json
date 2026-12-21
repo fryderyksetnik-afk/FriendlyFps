@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "nopush",
+  "version": "${version}",
+  "name": "NoPush",
+  "description": "Wylacza wypychanie gracza z bloku (np. po wejsciu perla w blok).",
+  "authors": ["Ty"],
+  "license": "MIT",
+  "environment": "client",
+  "mixins": ["nopush.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "1.21.4",
+    "java": ">=21"
+  }
+}
